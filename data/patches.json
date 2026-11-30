@@ -1,5 +1,18 @@
 [
   {
+    "headline": "Minor Update - 11-30-2026",
+    "patch_type": "update",
+    "gid": "1850460852999375",
+    "posttime": 1796052223,
+    "heroes": {},
+    "items": {},
+    "general": [
+      "Mid-Boss: Rejuvenator crystal drop time no longer depends on the net worth lead of the team that killed the Mid-Boss",
+      "Mid-Boss: Rejuvenator crystal drop time reduced from 7.5s to 6.5s",
+      "Unstable Rift: The trailing team no longer gains resists"
+    ]
+  },
+  {
     "headline": "Minor Update - 11-29-2026",
     "patch_type": "update",
     "gid": "1850460852997301",
